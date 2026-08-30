@@ -25,6 +25,6 @@ Highly motivated **Mechanical and Plant Maintenance Engineer** with hands-on exp
 ## 🌐 Connect with Me
 If you would like to discuss professional opportunities, engineering projects, or technical collaborations, feel free to reach out:
 
-- **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
+- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/damilola-gbadamosi-961068235?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **GitHub:** [kingdee27](https://github.com)# Gbadamosi-Damilola-Mukahil-
 Config files for my GitHub profile.
